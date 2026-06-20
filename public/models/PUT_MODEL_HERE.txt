@@ -1,0 +1,6 @@
+Copy model YOLO ONNX vào đây và đổi tên thành:
+
+best.onnx
+
+Đường dẫn cuối cùng phải là:
+public/models/best.onnx
